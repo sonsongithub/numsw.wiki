@@ -11,4 +11,10 @@
 # タスク分割
 
  - レンダリング実装
- - 演算系実装
+    - omochimetal
+    - colorbox
+ - マトリクス実装
+    - sonson
+    - ta.e
+
+
